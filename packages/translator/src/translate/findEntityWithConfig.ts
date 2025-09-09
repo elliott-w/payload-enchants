@@ -58,6 +58,7 @@ export const findEntityWithConfig = async (
     : payload.findByID({
         collection: collectionSlug as CollectionSlug,
         depth: 0,
+        draft: true,
         fallbackLocale: undefined,
         id: id as number | string,
         locale: locale as any,

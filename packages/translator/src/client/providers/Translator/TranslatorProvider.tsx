@@ -81,13 +81,22 @@ export const TranslatorProvider = ({ children }: { children: ReactNode }) => {
   const [localeToTranslateFrom, setLocaleToTranslateFrom] = useState<string>('');
 
   useEffect(() => {
+    const localeToTranslateFromExists = localesOptions.find(
+      (each) => localeToTranslateFrom === each.code,
+    );
+
+    if (localeToTranslateFrom && localeToTranslateFromExists) return;
     const defaultFromOptions = localesOptions.find(
       (each) => localization.defaultLocale === each.code,
     );
 
-    if (defaultFromOptions) setLocaleToTranslateFrom(defaultFromOptions.code);
+    if (defaultFromOptions) {
+      setLocaleToTranslateFrom(defaultFromOptions.code);
+
+      return;
+    }
     setLocaleToTranslateFrom(localesOptions[0].code);
-  }, [locale, localesOptions, localization.defaultLocale]);
+  }, [locale, localization.locales, localization.defaultLocale]);
 
   const closeTranslator = () => modal.closeModal(modalSlug);
 
