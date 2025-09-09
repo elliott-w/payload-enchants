@@ -1,5 +1,7 @@
 import type { TextField } from 'payload';
 
+import { fieldsBasePath } from '../fieldsBasePath';
+
 type FieldFunctionProps = {
   /**
    * Tell the component if the generate AI function is available as configured in the plugin config
@@ -27,7 +29,7 @@ export const MetaTitleField: FieldFunction = ({
             hasGenerateTitleAi: hasGenerateAi,
             hasGenerateTitleFn: hasGenerateFn,
           },
-          path: 'src/payload/plugins/seo/fields/MetaTitle/MetaTitleComponent#MetaTitleComponent',
+          path: `${fieldsBasePath}#MetaTitleComponent`,
         },
       },
     },

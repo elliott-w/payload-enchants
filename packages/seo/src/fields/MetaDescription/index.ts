@@ -1,5 +1,7 @@
 import type { TextareaField } from 'payload';
 
+import { fieldsBasePath } from '../fieldsBasePath';
+
 type FieldFunctionProps = {
   /**
    * Tell the component if the generate AI function is available as configured in the plugin config
@@ -31,7 +33,7 @@ export const MetaDescriptionField: FieldFunction = ({
             hasGenerateDescriptionAi: hasGenerateAi,
             hasGenerateDescriptionFn: hasGenerateFn,
           },
-          path: 'src/payload/plugins/seo/fields/MetaDescription/MetaDescriptionComponent#MetaDescriptionComponent',
+          path: `${fieldsBasePath}#MetaDescriptionComponent`,
         },
       },
     },

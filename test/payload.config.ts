@@ -1,5 +1,5 @@
 // import { betterLocalizedFields } from '@payload-enchants/better-localized-fields';
-import { copyResolver, translator } from '@payload-enchants/translator';
+import { copyResolver, translator } from '@elliott-w/payload-enchants-translator';
 import { seoPlugin } from '@payload-enchants/seo';
 import { mongooseAdapter } from '@payloadcms/db-mongodb';
 import { postgresAdapter } from '@payloadcms/db-postgres';

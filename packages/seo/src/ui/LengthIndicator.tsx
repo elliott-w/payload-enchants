@@ -3,8 +3,8 @@
 import { useTranslation } from '@payloadcms/ui';
 import React, { Fragment, useEffect, useState } from 'react';
 
-import type { PluginSEOTranslationKeys, PluginSEOTranslations } from '../translations/index.js';
-import { Pill } from './Pill.js';
+import type { PluginSEOTranslationKeys, PluginSEOTranslations } from '../translations';
+import { Pill } from './Pill';
 
 export const LengthIndicator: React.FC<{
   maxLength?: number;

@@ -1,5 +1,7 @@
 import type { UIField } from 'payload';
 
+import { fieldsBasePath } from '../fieldsBasePath';
+
 type FieldFunctionProps = {
   descriptionOverrides?: {
     maxLength?: number;
@@ -51,7 +53,7 @@ export const OverviewField: FieldFunction = ({
             titleOverrides,
             titlePath,
           },
-          path: 'src/payload/plugins/seo/fields/Overview/OverviewComponent#OverviewComponent',
+          path: `${fieldsBasePath}#OverviewComponent`,
         },
       },
     },

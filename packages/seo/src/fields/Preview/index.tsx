@@ -1,5 +1,7 @@
 import type { UIField } from 'payload';
 
+import { fieldsBasePath } from '../fieldsBasePath';
+
 type FieldFunctionProps = {
   /**
    * Path to the description field to use for the preview
@@ -37,7 +39,7 @@ export const PreviewField: FieldFunction = ({
             hasGenerateURLFn: hasGenerateFn,
             titlePath,
           },
-          path: 'src/payload/plugins/seo/fields/Preview/PreviewComponent#PreviewComponent',
+          path: `${fieldsBasePath}#PreviewComponent`,
         },
       },
     },

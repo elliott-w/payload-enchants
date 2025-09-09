@@ -1,11 +1,11 @@
 {
-  "name": "@payload-enchants/translator",
-  "version": "1.3.0",
+  "name": "@elliott-w/payload-enchants-translator",
+  "version": "1.0.0",
   "private": false,
-  "bugs": "https://github.com/r1tsuu/payload-enchants/issues",
-  "repository": "https://github.com/r1tsuu/payload-enchants",
+  "bugs": "https://github.com/elliott-w/payload-enchants/issues",
+  "repository": "https://github.com/elliott-w/payload-enchants",
   "license": "MIT",
-  "author": "r1tsuu",
+  "author": "elliott-w",
   "type": "module",
   "exports": {
     ".": {

@@ -1,5 +1,7 @@
 import type { CollectionSlug, UploadField } from 'payload';
 
+import { fieldsBasePath } from '../fieldsBasePath';
+
 type FieldFunctionProps = {
   /**
    * Tell the component if the generate function is available as configured in the plugin config
@@ -19,7 +21,7 @@ export const MetaImageField: FieldFunction = ({ hasGenerateFn = false, overrides
           clientProps: {
             hasGenerateImageFn: hasGenerateFn,
           },
-          path: 'src/payload/plugins/seo/fields/MetaImage/MetaImageComponent#MetaImageComponent',
+          path: `${fieldsBasePath}#MetaImageComponent`,
         },
       },
       description: 'Maximum upload file size: 12MB. Recommended file size for images is <500KB.',
